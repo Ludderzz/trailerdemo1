@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 
 const reasons = [
   { icon: '⚡', title: 'Instant Booking', desc: 'Book via WhatsApp in minutes. No waiting, no complicated forms. We respond fast.' },
-  { icon: '🛡️', title: 'Well Maintained', desc: 'Every trailer is regularly serviced and safety-checked before every hire.' },
+  { icon: '🛡️', title: 'Quality Equipment', desc: 'Our trailers are thoroughly checked and well looked-after — solid, reliable gear that does the job without letting you down.' },
   { icon: '💰', title: 'Fair Rates', desc: 'Transparent pricing with no hidden fees. What you see is what you pay.' },
   { icon: '🤝', title: 'Local & Reliable', desc: "We're a local business that cares. Real people, real service, real reliability." },
   { icon: '🔧', title: 'Full Gear', desc: 'Ratchet straps, ramps, and safety chains provided. We set you up for success.' },
@@ -27,7 +27,7 @@ export default function WhyUs() {
               The Smarter Way<br />To <span style={{ color: 'var(--yellow)' }}>Move Stuff</span>
             </h2>
             <p style={{ fontSize: 'clamp(14px, 3vw, 16px)', color: 'rgba(255,255,255,0.65)', lineHeight: 1.8, marginBottom: 32 }}>
-              We've been helping locals move, shift, and haul for years. Our reputation is built on reliability, fair prices, and genuine service. You're getting more than just a trailer — you're getting peace of mind.
+              We've been helping locals move, shift, and haul for years. Our trailers might not be fresh off the showroom floor, but they're solid, well cared-for, and ready for work — backed by fair prices and genuine service. When you hire from Taylor's, you get the job done without the hassle.
             </p>
             <button onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               style={{

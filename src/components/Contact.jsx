@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 
-const WHATSAPP_NUMBER = '61400000000'
+const WHATSAPP_NUMBER = '447895891446'
 
 const inputStyle = {
   width: '100%', background: 'rgba(255,255,255,0.04)',

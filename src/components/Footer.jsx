@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import Logo from './Logo'
 
-const WHATSAPP_NUMBER = '61400000000'
+const WHATSAPP_NUMBER = '447895891446'
 
 export default function Footer() {
   const year = new Date().getFullYear()

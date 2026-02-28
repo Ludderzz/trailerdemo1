@@ -70,7 +70,7 @@ export default function Hero() {
             fontSize: 'clamp(15px, 4vw, 18px)', color: 'rgba(255,255,255,0.6)',
             maxWidth: 480, lineHeight: 1.7, marginBottom: 40,
           }}>
-          Professional trailer hire made simple. From box trailers to car carriers — we've got the right rig for every job.
+          Professional trailer hire made simple. From box trailers to car carriers — quality, well-kept gear available when you need it, at a price that makes sense.
         </motion.p>
 
         <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }}
